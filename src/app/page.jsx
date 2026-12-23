@@ -46,7 +46,7 @@ const HomePage = async () => {
                                 </div>
                                 <div>
                                     <h3 className="font-heading text-hot-pink mb-2">Master craftsmanship</h3>
-                                    <p className="text-sm md:text-base text-gray-700 leading-relaxed">Over 10 years of sushi chef experience with traditional Japanese techniques</p>
+                                    <p className="text-sm md:text-base text-gray-700 leading-relaxed">Over 10 years of sushi chef experience using traditional Japanese techniques with every dish prepared fresh to order.</p>
                                 </div>
                             </div>
                         </div>
@@ -95,7 +95,7 @@ const HomePage = async () => {
                         <h2 className="font-heading text-hot-pink mb-4 md:mb-6 text-center">
                             Find us
                         </h2>
-                        <LocationInfo openingHoursText={openingHoursText} restaurantStatus={restaurantStatus} />
+                        <LocationInfo openingHoursText={openingHoursText} openingHours={openingHours} restaurantStatus={restaurantStatus} />
                     </section>
 
                     {/* Contact Methods */}

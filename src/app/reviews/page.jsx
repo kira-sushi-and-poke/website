@@ -13,9 +13,6 @@ const ReviewsPage = () => {
                 5-star reviews from customers across Chester-le-Street and County Durham. See why locals love our fresh <Link href="/menu#sushi" className="text-hot-pink font-semibold hover:underline">sushi</Link>, <Link href="/menu#poke" className="text-hot-pink font-semibold hover:underline">poke bowls</Link>, and <Link href="/menu#hot" className="text-hot-pink font-semibold hover:underline">Japanese hot dishes</Link>.
             </p>
 
-            {/* Reviews Section */}
-            <Reviews />
-
             {/* SEO Content Section - After Reviews */}
             <div className="mt-12 max-w-4xl mx-auto">
                 <div className="bg-white border-2 border-hot-pink rounded-lg p-6 md:p-8">
@@ -40,7 +37,7 @@ const ReviewsPage = () => {
                     Leave us a review!
                 </h2>
                 <p className="text-gray-700 mb-6">
-                    We'd love to hear about your experience. Share your thoughts on your favorite platform — and see what others are saying too!
+                    We'd love to hear about your experience. Share your thoughts on your favorite platform and see what others are saying too!
                 </p>
                 <div className="flex flex-wrap justify-center gap-4">
                     <a
@@ -71,6 +68,9 @@ const ReviewsPage = () => {
                     </a>
                 </div>
             </div>
+
+            {/* Reviews Section */}
+            <Reviews />
         </div>
     );
 };

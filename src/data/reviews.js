@@ -4,18 +4,18 @@
 export const reviews = {
     google: [{
         id: 1,
-        name: "Duncan",
+        name: "Em",
         rating: 5,
-        comment: "Ordered from here for the first time tonight and very much enjoyed! Well-sized portions, reasonable prices and delicious food - we will happily visit again",
-        date: "3 April 2026",
+        comment: "Unbelievably delicious and fresh food! The fish was phenomenal! In fact the entire poke bowl tasted divine! The service was great - the staff knew about coeliac disease and were able to cater. There’s even a gluten free menu! The atmosphere is a lot of fun! I was impressed and will have to return to try their sushi! Recommend!",
+        date: "November 2026",
         platform: "google"
     },
     {
         id: 2,
-        name: "Ash Canvin",
+        name: "Roy Lau",
         rating: 5,
-        comment: "First time trying this place and won't be the last. We had a mixture of curries sushi rolls both vegetarian and non veggie. So tasty and fresh. Portion sizes are really good, bigger than what they appear in the pictures. Packaging and presentation was great too.",
-        date: "17 April 2026",
+        comment: "A fantastic dining experience all around. The assorted sushi and sashimi platter was exceptionally fresh and flavorful, especially given the reasonable price. Topped off with a great atmosphere and genuinely friendly service from both the chef and staff - highly recommended !",
+        date: "December 2026",
         platform: "google"
     }],
     facebook: [
@@ -66,23 +66,39 @@ export const reviews = {
             comment: "This place is just amazing, the food is beautiful and so carefully prepared with such attention to detail! I will definitely be back! 100% recommend! Xx",
             date: "21 Mar 2026",
             platform: "facebook"
+        },
+        {
+            id: 12,
+            name: "Jacy Liadopoulos",
+            rating: 5,
+            comment: "Visited for the first time today, but it won't be the last. Really impressed with the food, tasted great and portion size was huge!",
+            date: "19 Nov 2026",
+            platform: "facebook"
+        },
+        {
+            id: 13,
+            name: "MJ Nix",
+            rating: 5,
+            comment: "Took my partner here today for his birthday as sushi is his favourite, and he was blown away by how fresh and tasty the food was! The edible flowers were a beautiful touch, and the chef even wrote happy birthday on our plate with caramel for dessert! Delicious food, wonderful service, and the new decor looks amazing! Thank you for making his birthday special, we had a wonderful time! ",
+            date: "18 Sep 2026",
+            platform: "facebook"
         }
     ],
     tripadvisor: [
         {
             id: 10,
-            name: "Matt T",
-            comment: "Some of the best sushi I have ever had and I mean that with no exaggeration! The presentation was incredible. Would certainly recommend!",
+            name: "Travellinglily",
+            comment: "The crispy rice is amazing. I would visit just for that! The platter is excellent. Don’t be put off by the location as the sushi is excellent. The tuna is exceptional.",
             rating: 5,
-            date: "27 Mar 2026",
+            date: "October 2026",
             platform: "tripadvisor"
         },
         {
             id: 5,
-            name: "StevefromWashington",
+            name: "Trail708144",
             rating: 5,
-            comment: "Excellent fresh sushi and very tasty chicken katsu curry. Top quality food at sensible prices.",
-            date: "28 Feb 2026",
+            comment: "Amazing. What can I say. High quality sushi in Chester le street .. everything is perfect about this place - friendly , family feel but high quality food . Our kids all like different things and it has something for everyone.. we have had one take away and ate in restaurant last week - both times food was glorious.. thank you again team Kira .. looking forward to another visit to restaurant soon to taste your latest creations ..,, Jane and family",
+            date: "September 2026",
             platform: "tripadvisor"
         }
     ]
