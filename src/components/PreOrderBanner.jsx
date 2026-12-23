@@ -8,7 +8,7 @@ export default function PreOrderBanner({ restaurantStatus }) {
   const { nextOpenDate, overrideActive } = restaurantStatus;
   
   // Check if "closed until further notice" (no next open date + override active)
-  const isClosedIndefinitely = !nextOpenDate && overrideActive;
+  const isClosedIndefinitely = !nextOpenDate && !isOpen && overrideActive;
 
   // Format next open date if available
   const nextOpenText = nextOpenDate 

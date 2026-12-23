@@ -41,7 +41,7 @@ export default function OrderMenuClient({ menuData, restaurantStatus }) {
     const { isOpen, nextOpenDate, overrideActive } = restaurantStatus;
     
     // Check if restaurant is "closed until further notice"
-    const isClosedIndefinitely = !nextOpenDate && overrideActive;
+    const isClosedIndefinitely = !nextOpenDate && !isOpen && overrideActive;
 
     // Set mounted state to prevent hydration mismatch
     useEffect(() => {

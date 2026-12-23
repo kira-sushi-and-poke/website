@@ -59,8 +59,8 @@ export const DEFAULT_OPENING_HOURS = {
   Tuesday: { open: "12:00", close: "19:00" },
   Wednesday: { open: "12:00", close: "19:00" },
   Thursday: { open: "12:00", close: "19:00" },
-  Friday: { open: "12:00", close: "19:30" },
-  Saturday: { open: "12:00", close: "19:30" },
+  Friday: { open: "12:00", close: "21:00" },
+  Saturday: { open: "12:00", close: "21:00" },
   Sunday: { open: "12:00", close: "19:00" }
 };
 
@@ -72,8 +72,8 @@ export const DEFAULT_OPENING_HOURS_SCHEMA = [
   "Tu 12:00-19:00",
   "We 12:00-19:00",
   "Th 12:00-19:00",
-  "Fr 12:00-19:30",
-  "Sa 12:00-19:30",
+  "Fr 12:00-21:00",
+  "Sa 12:00-21:00",
   "Su 12:00-19:00"
 ];
 
